@@ -8,4 +8,5 @@ digital twins, and IoT sensor visualization for infrastructure.
 - 📚 Currently learning: backend architecture, applied AI, and the
   3D × AI intersection
 - 💼 LinkedIn: https://www.linkedin.com/in/afraj-attar/
+- 🌐 Portfolio website: https://afraj-attar.github.io/
 - 📫 afraj.attar@gmail.com
